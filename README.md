@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Parking Garage Test Automation Framework
 
 This repository contains a Java 17 black-box test automation framework for the Parking Garage Management System described in `Building-project.pdf`.
