@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+out/
+screenshots/
+.DS_Store
+.metadata/
+.recommenders/
