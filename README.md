@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Parking Garage Test Automation Framework
 
 This repository contains a Java 17 black-box test automation framework for the Parking Garage Management System described in `Building-project.pdf`.
@@ -752,3 +753,7 @@ mvn test -Pui-test \
 ```
 
 Do not run multiple suites against shared mutable data unless the application and fixture strategy have been validated for parallel execution.
+=======
+# Parking_Application
+This repository contains the initial framework setup for Parking Garage Management System
+>>>>>>> a5a62445129bbe49cc97a4596f9d54f6f8d746ef
